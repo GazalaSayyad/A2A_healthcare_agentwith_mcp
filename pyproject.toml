@@ -1,0 +1,26 @@
+[project]
+name = "a2a_healthcare_agents"
+version = "0.1.0"
+description = "Agent-to-Agent healthcare demonstration with multiple frameworks (A2A SDK, ADK, LangGraph, BeeAI)."
+authors = [
+    {name = "Your Name", email = "you@example.com"},
+]
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.dependencies]
+beeai-framework = "*"
+google-adk = "*"
+google-genai = "*"
+python-dotenv = "*"
+a2a-framework = "*"
+httpx = "*"
+mcp = "*"
+nest-asyncio = "*"
+ipython = "*"
+uvicorn = "*"
+fastapi = "*"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

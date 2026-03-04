@@ -171,24 +171,26 @@ LANGCHAIN_TRACING_V2=false
 
 ### 3. Install Dependencies
 
+Dependencies are managed through `pyproject.toml`. You can install them using standard tooling:
+
 ```powershell
-# Using uv (recommended)
+# Using uv (recommended, picks up pyproject.toml)
 uv sync
 
-# Or using pip
-pip install -r requirements.txt
+# Or with pip via PEP 517 build/install
+python -m pip install .
 ```
 
-Typical dependencies:
-- `a2a-framework` - A2A SDK for agent communication
-- `adk` - Agent Development Kit
-- `google-genai` - Google Gemini API
-- `langgraph` - LangGraph for agent orchestration
-- `beeai` - BeeAI framework
-- `mcp` - Model Context Protocol
-- `uvicorn` - ASGI server
-- `fastapi` - Web framework
-- `python-dotenv` - Environment management
+Typical dependencies (declared in `pyproject.toml`):
+- `a2a-framework` – A2A SDK for agent communication
+- `google-adk` – Agent Development Kit
+- `google-genai` – Google Gemini API
+- `langgraph` – LangGraph for agent orchestration
+- `beeai-framework` – BeeAI framework
+- `mcp` – Model Context Protocol
+- `uvicorn` – ASGI server
+- `fastapi` – Web framework
+- `python-dotenv` – Environment management
 
 ### 4. Running the System
 
